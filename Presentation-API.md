@@ -1,4 +1,4 @@
-### Can you have different rights attributions in one manifest? E.g. different rights for every page in the manifest of a book?
+### Can I have different rights attributions in one manifest? E.g. different rights for every page in the manifest of a book?
 Generally, the property “rights” in a JSON manifest can be attributed to every Resource Type like the Collection, the Manifest or the Canvas. For further information see also [Presentation API Documentation](https://iiif.io/api/presentation/3.0/#2-resource-type-overview) Descriptive properties/rights.
 
 ### What is the function of a manifest?
