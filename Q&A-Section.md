@@ -1,0 +1,1 @@
+In this section you will find frequently asked questions regarding the IIIF implementation.
