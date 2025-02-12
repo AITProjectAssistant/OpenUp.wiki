@@ -1,4 +1,4 @@
-### Which basic backend features do I need to get started with my own IIIF conversion?
+### Which basic backend features do I need to get started with my own IIIF image conversion?
 Generally, you need a Web server and an Image server to implement the IIIF Image API to your digital data. There are a few different possibilities: Either your current DAMS offers IIIF compatibility or you host your own version of a Image server like IIPImage, Loris or Cantaloupe. If an institutional server is not an option for you, you could also use the hosted version (e.g. Internet Archive).
 
 ### Why is it necessary to convert images to TIFF-files?
