@@ -6,3 +6,7 @@ The manifest represents an object and the resources it contains. It contains des
 
 ### What is JSON?
 JSON (JavaScript Object Notation) is a common Markup language and envelopes all the information about a digital IIIF resource. A manifest is a single JSON file that is accessible online via a URL that mostly points to a local server of the institution providing the digital resources and manifests. Any IIIF tool (viewer etc.) can read this file and work with the information inside.
+
+### What should I consider with thumbnails of iiif content?
+Roughly speaking, there are two ways of providing thumbnails to your IIIF content: Either you let the IIIF image server render the thumbnail, or you provide a fixed size thumbnail (in a canvas).
+Both solutions have their advantages and disadvantages, and these are described in detail in this IIIF implementation discussion page.
