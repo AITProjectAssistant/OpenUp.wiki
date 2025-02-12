@@ -10,3 +10,4 @@ JSON (JavaScript Object Notation) is a common Markup language and envelopes all 
 ### What should I consider with thumbnails of iiif content?
 Roughly speaking, there are two ways of providing thumbnails to your IIIF content: Either you let the IIIF image server render the thumbnail, or you provide a fixed size thumbnail (in a canvas).
 Both solutions have their advantages and disadvantages, and these are described in detail in this IIIF [implementation discussion](https://iiif.io/api/cookbook/recipe/0232-image-thumbnail-canvas/) page.
+For a more general introduction to thumbnails, see the [Image Thumbnail for Manifest](https://iiif.io/api/cookbook/recipe/0117-add-image-thumbnail/) recipe.
