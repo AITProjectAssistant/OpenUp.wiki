@@ -10,4 +10,9 @@ JSON (JavaScript Object Notation) is a common Markup language and envelopes all 
 ### What should I consider with thumbnails of iiif content?
 Roughly speaking, there are two ways of providing thumbnails to your IIIF content: Either you let the IIIF image server render the thumbnail, or you provide a fixed size thumbnail (in a canvas).
 Both solutions have their advantages and disadvantages, and these are described in detail in this IIIF [implementation discussion](https://iiif.io/api/cookbook/recipe/0232-image-thumbnail-canvas/) page.
+
 For a more general introduction to thumbnails, see the [Image Thumbnail for Manifest](https://iiif.io/api/cookbook/recipe/0117-add-image-thumbnail/) recipe.
+
+### Can I tell the presentation client to start with a selected page, eg. of a book, (and skip certain pages)?
+If you like to skip the blank pages or the binding of a book and start with a certain page you could use the 'start' property in your IIIF manifest.
+The use case [Load Manifest Beginning with a Specific Canvas](https://iiif.io/api/cookbook/recipe/0202-start-canvas/) describes the implementation of the 'start' property for the second page of a book. 
