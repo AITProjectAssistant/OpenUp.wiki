@@ -13,6 +13,6 @@ Both solutions have their advantages and disadvantages, and these are described 
 
 For a more general introduction to thumbnails, see the [Image Thumbnail for Manifest](https://iiif.io/api/cookbook/recipe/0117-add-image-thumbnail/) recipe.
 
-### Can I tell the presentation client to start with a selected page, eg. of a book, (and skip certain pages)?
+### Can I tell the presentation client to start with a selected page, eg. of a book, (and skip previous pages)?
 If you like to skip the blank pages or the binding of a book and start with a certain page you could use the 'start' property in your IIIF manifest.
 The use case [Load Manifest Beginning with a Specific Canvas](https://iiif.io/api/cookbook/recipe/0202-start-canvas/) describes the implementation of the 'start' property for the second page of a book. 
