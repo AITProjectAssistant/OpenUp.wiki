@@ -2,8 +2,9 @@
 * [What is the function of a manifest?](https://github.com/AITProjectAssistant/OpenUp/wiki/Presentation-API#what-is-the-function-of-a-manifest)
 * [What is JSON?](https://github.com/AITProjectAssistant/OpenUp/wiki/Presentation-API#what-is-json)
 * [What should I consider with thumbnails of IIIF content?](https://github.com/AITProjectAssistant/OpenUp/wiki/Presentation-API#what-should-i-consider-with-thumbnails-of-iiif-content)
-* [Are there any requirements for the metadata property in the IIIF JSON Manifest?](https://github.com/AITProjectAssistant/OpenUp/wiki/Presentation-API#are-there-any-requirements-for-the-metadata-property-in-the-iiif-json-manifest)
 * [Can I tell the presentation client to start with a selected page, eg. of a book, (and skip previous pages)?](https://github.com/AITProjectAssistant/OpenUp/wiki/Presentation-API#can-i-tell-the-presentation-client-to-start-with-a-selected-page-eg-of-a-book-and-skip-previous-pages)
+* [Are there any requirements for the metadata property in the IIIF JSON Manifest?](https://github.com/AITProjectAssistant/OpenUp/wiki/Presentation-API#are-there-any-requirements-for-the-metadata-property-in-the-iiif-json-manifest)
+
 
 ***
 
