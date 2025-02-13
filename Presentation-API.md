@@ -16,3 +16,8 @@ For a more general introduction to thumbnails, see the [Image Thumbnail for Mani
 ### Can I tell the presentation client to start with a selected page, eg. of a book, (and skip previous pages)?
 If you like to skip the blank pages or the binding of a book and **begin the viewing experience with a certain page** you could use the 'start' property in your IIIF manifest.
 The use case [Load Manifest Beginning with a Specific Canvas](https://iiif.io/api/cookbook/recipe/0202-start-canvas/) describes the implementation of the 'start' property for the second page of a book. 
+
+### Are there any requirements for the metadata property in the IIIF JSON Manifest?
+In general, there are no specifications on the metadata property's content. An entry might be used to convey information about the creation of the object, a physical description, ownership information, or other purposes. Concerning the syntax, it must contain an **array** of JSON objects, where each item in the array has both **label** and **value** properties. The values of both label and value must be JSON objects.
+
+The metadata property should occur in the Collection and the Manifest, but can also be part of the Canvas or other resource types. Clients (e.g. viewers) should display the entries in the order provided, so the viewing experience is influenced by the client. Read more in the [IIIF metadata section](https://iiif.io/api/presentation/3.0/#metadata).
