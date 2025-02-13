@@ -1,3 +1,11 @@
+* [Can I have different rights attributions in one manifest? E.g. different rights for every page in the manifest of a book?](https://github.com/AITProjectAssistant/OpenUp/wiki/Presentation-API#can-i-have-different-rights-attributions-in-one-manifest-eg-different-rights-for-every-page-in-the-manifest-of-a-book)
+* [What is the function of a manifest?](https://github.com/AITProjectAssistant/OpenUp/wiki/Presentation-API#what-is-the-function-of-a-manifest)
+* [What is JSON?](https://github.com/AITProjectAssistant/OpenUp/wiki/Presentation-API#what-is-json)
+* [What should I consider with thumbnails of IIIF content?](https://github.com/AITProjectAssistant/OpenUp/wiki/Presentation-API#what-should-i-consider-with-thumbnails-of-iiif-content)
+* [Are there any requirements for the metadata property in the IIIF JSON Manifest?](https://github.com/AITProjectAssistant/OpenUp/wiki/Presentation-API#are-there-any-requirements-for-the-metadata-property-in-the-iiif-json-manifest)
+
+***
+
 ### Can I have different rights attributions in one manifest? E.g. different rights for every page in the manifest of a book?
 Generally, the property 'rights' in a JSON manifest can be attributed to every Resource Type like the Collection, the Manifest or the Canvas. For further information see also [Presentation API Documentation](https://iiif.io/api/presentation/3.0/#2-resource-type-overview) Descriptive properties/rights.
 
