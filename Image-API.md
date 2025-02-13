@@ -1,5 +1,5 @@
-* [Which basic backend features do I need to get started with my own IIIF image conversion?]
-* [Why is it necessary to convert images to TIFF-files?]
+* [Which basic backend features do I need to get started with my own IIIF image conversion?](https://github.com/AITProjectAssistant/OpenUp/wiki/Image-API#which-basic-backend-features-do-i-need-to-get-started-with-my-own-iiif-image-conversion)
+* [Why is it necessary to convert images to TIFF-files?](https://github.com/AITProjectAssistant/OpenUp/wiki/Image-API#why-is-it-necessary-to-convert-images-to-tiff-files)
 
 ***
 
