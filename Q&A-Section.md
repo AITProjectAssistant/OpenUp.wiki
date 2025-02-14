@@ -3,7 +3,7 @@ This Wiki contains Questions and Answers for Europeana Aggregators and Content P
 
 We have grouped the questions according to their connection to the various IIIF APIs.
 
-* [Image API](https://github.com/AITProjectAssistant/OpenUp/wiki/Image-API)
+* [Image API](https://github.com/OpenUp/wiki/Image-API)
 
-* [Presentation API](https://github.com/AITProjectAssistant/OpenUp/wiki/Presentation-API)
+* [Presentation API](https://github.com/OpenUp/wiki/Presentation-API)
 
