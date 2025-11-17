@@ -4,8 +4,8 @@
 * [What should I consider with thumbnails of IIIF content?](https://github.com/AITProjectAssistant/OpenUp/wiki/Presentation-API#what-should-i-consider-with-thumbnails-of-iiif-content)
 * [Can I tell the presentation client to start with a selected page, eg. of a book, (and skip previous pages)?](https://github.com/AITProjectAssistant/OpenUp/wiki/Presentation-API#can-i-tell-the-presentation-client-to-start-with-a-selected-page-eg-of-a-book-and-skip-previous-pages)
 * [Are there any requirements for the metadata property in the IIIF JSON Manifest?](https://github.com/AITProjectAssistant/OpenUp/wiki/Presentation-API#are-there-any-requirements-for-the-metadata-property-in-the-iiif-json-manifest)
-* [Does the 3D viewer offer support for 100/200 MB GLB models?](https://github.com/AITProjectAssistant/OpenUp/wiki/Presentation-API#does-the-3d-viewer-offer-support-for-100-200-mb-glb-models)
-* [How can audio/video files be presented through the timeline?](https://github.com/AITProjectAssistant/OpenUp/wiki/Presentation-API#how-can-audio-video-files-be-presented-through-the-timeline)
+* [Does the 3D viewer offer support for 100/200 MB GLB models?](https://github.com/AITProjectAssistant/OpenUp/wiki/Presentation-API#does-the-3d-viewer-offer-support-for-100200-mb-glb-models)
+* [How can audio/video files be presented through the timeline?](https://github.com/AITProjectAssistant/OpenUp/wiki/Presentation-API#how-can-audiovideo-files-be-presented-through-the-timeline)
 
 ***
 
