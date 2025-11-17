@@ -1,4 +1,4 @@
-* [Is it necessary for images to be open-licensed for IIIF?](https://github.com/AITProjectAssistant/OpenUp/wiki/Presentation-API#is-it-necessary-for-images-to-be-open-licensed-for-iiif)
+* [Is it necessary for images to be open-licensed for IIIF?](https://github.com/AITProjectAssistant/OpenUp/wiki/General-IIIF-questions#is-it-necessary-for-images-to-be-open-licensed-for-iiif)
 
 ***
 
