@@ -1,6 +1,6 @@
 * [Is it necessary for images to be open-licensed for IIIF?](https://github.com/AITProjectAssistant/OpenUp/wiki/General-IIIF-questions#is-it-necessary-for-images-to-be-open-licensed-for-iiif)
-* [How does the integration of IIIF work in Omeka?]()
-* [Are there any IIIF extensions for Mediawiki?]()
+* [How does the integration of IIIF work in Omeka?](https://github.com/AITProjectAssistant/OpenUp/wiki/General-IIIF-questions/_edit#how-does-the-integration-of-iiif-work-in-omeka)
+* [Are there any IIIF extensions for Mediawiki?](https://github.com/AITProjectAssistant/OpenUp/wiki/General-IIIF-questions/_edit#are-there-any-iiif-extensions-for-mediawiki)
 
 ***
 
