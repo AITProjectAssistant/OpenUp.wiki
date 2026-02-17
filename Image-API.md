@@ -2,6 +2,7 @@
 * [Why is it necessary to convert images to TIFF-files?](https://github.com/AITProjectAssistant/OpenUp/wiki/Image-API#why-is-it-necessary-to-convert-images-to-tiff-files)
 * [Is there a risk to performance based on how the server was set up?](https://github.com/AITProjectAssistant/OpenUp/wiki/Image-API#is-there-a-risk-to-performance-based-on-how-the-server-was-set-up)
 * [Is it possible to convert pdfs with the image conversion script?](https://github.com/AITProjectAssistant/OpenUp/wiki/Image-API#is-it-possible-to-convert-pdfs-woth-the-image-conversion-script)
+* [Is it possible to use the conversion script for TIFF generation in a Windows environment?](https://github.com/AITProjectAssistant/OpenUp/wiki/Image-API/_edit#is-it-possible-to-use-the-conversion-script-for-tiff-generation-in-a-windows-environment)
 
 ***
 
@@ -30,3 +31,8 @@ Poor configuration — especially no caching or generating tiles dynamically wit
 
 ### Is it possible to convert pdfs with the image conversion script?
 **Yes**, but only if your system’s VIPS installation includes PDF support (via Poppler). Otherwise, PDFs won’t be converted. However, it is necessary to modify the script.
+
+***
+
+### Is it possible to use the conversion script for TIFF generation in a Windows environment?
+Generally, the conversion script is built for a Linux environment and not for Windows. There is the possibility (provided that you have access to extended technical knowledge) to install a WSL (Windows subsystem for Linux) or to individually make adjustments in the conversion script to build it for Windows.
