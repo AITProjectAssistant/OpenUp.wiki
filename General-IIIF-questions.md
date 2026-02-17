@@ -9,6 +9,8 @@
 
 It’s only recommended — not required — to include a rights or license statement in the IIIF manifest for clarity.
 
+***
+
 ### How does the integration of IIIF work in Omeka?
 There are many ways and open source solutions to integrate IIIF in Omeka, depending on your goals and needs. Here are a few examples and helpful links you can look through:
 
@@ -18,6 +20,8 @@ There are many ways and open source solutions to integrate IIIF in Omeka, depend
    * https://omeka.org/classic/plugins/IiifItems/
    * https://omeka.org/classic/plugins/IiifItemEmbed/
    * https://omeka.org/classic/plugins/UniversalViewer/
+
+***
 
 ### Are there any IIIF extensions for Mediawiki?
 **Yes.** You can find more information about the Mediawiki extensions for IIIF here:
