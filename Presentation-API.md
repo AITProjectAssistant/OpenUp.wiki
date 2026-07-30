@@ -6,6 +6,8 @@
 * [Are there any requirements for the metadata property in the IIIF JSON Manifest?](https://github.com/AITProjectAssistant/OpenUp/wiki/Presentation-API#are-there-any-requirements-for-the-metadata-property-in-the-iiif-json-manifest)
 * [Does the 3D viewer offer support for 100/200 MB GLB models?](https://github.com/AITProjectAssistant/OpenUp/wiki/Presentation-API#does-the-3d-viewer-offer-support-for-100200-mb-glb-models)
 * [How can audio/video files be presented through the timeline?](https://github.com/AITProjectAssistant/OpenUp/wiki/Presentation-API#how-can-audiovideo-files-be-presented-through-the-timeline)
+* [Examples of data with IIIF annotations in Europeana?](https://github.com/AITProjectAssistant/OpenUp/wiki/Presentation-API#examples-of-data-with-IIIF-annotations-in-europeana)
+
 
 ***
 
@@ -69,3 +71,8 @@ IIIF Presentation API (v3) supports time-based canvases, which lets you display 
 * The media file (audio or video) is linked via the items → annotations → body structure.
 * The viewer automatically generates a timeline, allowing users to play, pause, and scrub.
 * Multiple files (e.g., chapters or segments) can be shown as sequential “ranges” in the timeline.
+
+***
+
+### Examples of data with IIIF annotations in Europeana?
+[Display of IIIF OCR annotations in a book via Europeana](https://www.europeana.eu/de/item/08711/https___www_biodiversitylibrary_org_item_10?page=3#annotations)
