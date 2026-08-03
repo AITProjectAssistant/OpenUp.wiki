@@ -1,7 +1,7 @@
 
-This Wiki contains Questions and Answers for Europeana Aggregators and Content Providers in regard to IIIF. 
+This wiki contains questions and answers relating to IIIF for Europeana aggregators and content providers.
 
-We have grouped the questions according to their connection to the various IIIF APIs.
+We have grouped the questions according to their relevance to the various IIIF APIs.
 
 * [Image API](https://github.com/AITProjectAssistant/OpenUp/wiki/Image-API)
 
